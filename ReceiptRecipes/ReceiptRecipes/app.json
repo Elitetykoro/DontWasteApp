@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Receipt Recipes",
+    "slug": "receipt-recipes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "receiptrecipes",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.receiptrecipes",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to scan grocery receipts",
+        "NSPhotoLibraryUsageDescription": "Used to pick receipt photos from your library"
+      }
+    },
+    "android": {
+      "package": "com.yourname.receiptrecipes",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Receipt Recipes to access your camera to scan receipts."
+        }
+      ]
+    ]
+  }
+}
